@@ -1,4 +1,4 @@
-Welcome to the healthCheck wiki!
+
 Here I will list the milestones achieved in sync with the tasks done on the project board.  
 
 * Connection to the api-server established on an AKS cluster. 
