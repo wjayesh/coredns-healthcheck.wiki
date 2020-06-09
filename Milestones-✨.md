@@ -17,3 +17,8 @@ Here I will list the milestones achieved in sync with the tasks done on the proj
 
   ![We can see that new pods have been created](https://user-images.githubusercontent.com/37150991/84131724-8dc16480-aa62-11ea-85d9-d9fe5117cbad.png)
   We can see that new pods have been created. 
+
+* Functionality of `dig` replicated using `miekg/exdns/q` inside the health-check app.
+  The first two IPs belong to the CoreDNS pods. The third is the `ClusterIP` for the `kube-dns` service.
+
+  ![](https://user-images.githubusercontent.com/37150991/84132415-7c2c8c80-aa63-11ea-99b9-9807b614489a.png)
