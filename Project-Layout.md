@@ -1,0 +1,1 @@
+Here, I will outline the project layout for recommendations and amendments.
