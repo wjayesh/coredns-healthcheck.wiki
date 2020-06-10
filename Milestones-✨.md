@@ -21,4 +21,6 @@ Here I will list the milestones achieved in sync with the tasks done on the proj
 * Functionality of `dig` replicated using `miekg/exdns/q` inside the health-check app.
   The first two IPs belong to the CoreDNS pods. The third is the `ClusterIP` for the `kube-dns` service.
 
-  ![](https://user-images.githubusercontent.com/37150991/84132415-7c2c8c80-aa63-11ea-99b9-9807b614489a.png)
+  ![](https://user-images.githubusercontent.com/37150991/84260469-b9624e80-ab37-11ea-8a53-a4e3f8d95875.png)
+
+  I have selected the kubernetes.default service to test the DNS response. 
